@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team - Rust </title>
+    <link rel="stylesheet" href="../css/style.css">
+    
+</head>
+<body>
+    <header>
+        <nav>
+            <a class= "lien_nav" id = lien_accueil href="index.html">Accueil</a>
+            <a class= "lien_nav" id = lien_equipe href="team.html">Équipe</a>
+            <a class= "lien_nav" id = lien_patch href="patch.html">Patch</a>
+            <a class= "lien_nav" id = lien_a_propos href="a_propos.html">À propos</a>
+        </nav>
+        <a href = "index.html">
+            <img class ="background" src="../media/images/téléchargement.png" alt="Background Image"> 
+        </a>
+    </header>
+
+        <section id="secteam">
+            <div class="teamdiv">
+                <h3>Équipe de Développement</h3>
+                <p>L'équipe de développement, dirigée par Garry Newman, est responsable de la programmation et de l'architecture du jeu. Ils travaillent sur les mécaniques de jeu, les optimisations et les mises à jour.</p>
+            </div>
+            <div class="teamdiv">
+                <h3>Équipe Artistique</h3>
+                <p>Les artistes créent les visuels du jeu, incluant les modèles 3D, les textures et les environnements. Leur travail rend Rust visuellement immersif et détaillé.</p>
+            </div>
+            <div class="teamdiv">
+                <h3>Équipe de Design</h3>
+                <p>L'équipe de design conçoit l'équilibre du jeu, les mécaniques et l'expérience utilisateur. Ils s'assurent que chaque patch améliore le gameplay.</p>
+            </div>
+            <div class="teamdiv1">
+                <h3>Équipe QA et Test</h3>
+                <p>Les testeurs identifient les bugs et assurent la stabilité du jeu. Leur travail est crucial pour des lancements sans faille.</p>
+            </div>
+            <div class="teamdiv1">
+                <h3>Équipe Community et Support</h3>
+                <p>Cette équipe gère les relations avec la communauté, les forums et le support. Ils écoutent les retours des joueurs pour améliorer le jeu.</p>
+            </div>
+            <div class="teamdiv1">
+                <h3>Équipe Marketing et Communication</h3>
+                <p>Responsable de la promotion du jeu, des annonces de patchs et de l'engagement des joueurs via les réseaux sociaux.</p>
+            </div>
+            
+        </section>
+        <button id="rejoindre" type="button">Rejoindre l'équipe</button>
+
+        <div id="formulaire">
+            <h3>Formulaire de candidature</h3>
+            <form id ="formulaire_afficher">
+
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom"><br><br>
+
+                <label for="prenom">Prénom :</label>
+                <input type="text" id="prenom" name="prenom"><br><br>
+
+                <label for="signe_astro">Signe astrologique :</label>
+                <select id="signe_astro" name="signe_astro">
+                    <option value ="">Sélectionnez votre signe</option>
+                    <option value="bélier">Bélier</option>
+                    <option value="taureau">Taureau</option>
+                    <option value="gémeaux">Gémeaux</option>
+                    <option value="cancer">Cancer</option>
+                    <option value="lion">Lion</option>
+                    <option value="vierge">Vierge</option>
+                    <option value="balance">Balance</option>
+                    <option value="scorpion">Scorpion</option>
+                    <option value="sagittaire">Sagittaire</option>
+                    <option value="capricorne">Capricorne</option>
+                    <option value="verseau">Verseau</option>
+                    <option value="poissons">Poissons</option>
+                </select><br><br>
+
+                <input id = "confirm_formulaire" type="submit" value="Envoyer">
+            </form>
+        </div>
+
+        <div id="form_valid" >
+            <h3>Merci pour votre candidature !</h3>
+            <p>Votre profil est compatible avec notre équipe et nous vous recontacterons bientôt (environs 2 ou 3 ans seulement).</p>
+        </div>
+
+        <div id="form_invalid" >
+            <h3>Votre candidature n'est pas compatible avec notre équipe.</h3>
+            <p>Nous ne vous contacterons plus jamais (Veuillez ne plus essayer de nous contacter que se soit dans le milieu professionnel ou personel, merci).</p>
+        </div>
+        
+
+
+    <footer>
+		<h1>
+			Si vous voulez en savoir plus sur Rust :<br>
+			<a id ="lien_foot" href="https://rust.facepunch.com/">Le vrai site de Rust</a>
+		</h1>
+	</footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
